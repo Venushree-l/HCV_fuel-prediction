@@ -1,0 +1,4 @@
+Models/random_forest_model.pkl
+venv/
+__pycache__/
+*.pyc
